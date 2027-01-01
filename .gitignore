@@ -1,0 +1,19 @@
+# Local settings
+.env
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Rust
+target/
+
+# Deployment packages and invoke output
+build/
+
+# Terraform (commit .terraform.lock.hcl)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
